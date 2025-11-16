@@ -7,6 +7,7 @@ This repository contains three main parts:
 - `Backend/` — NestJS API that proxies requests and handles auth
 - `frontend/` — React app for user interaction
 
+
 Purpose: provide a working system to improve resumes and find relevant jobs. The README below shows the minimum required steps to run it locally.
 
 ---
